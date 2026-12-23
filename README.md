@@ -1,2 +1,12 @@
-# echo-fist
+# Echo Fist
 A mixed-reality fantasy RPG where physical gestures unleash enchanted items, goblins guard loot, and bosses learn your fighting style. A PICO Space Program project.
+
+## Development
+
+Open `EchoFist/` as the Unity project. On Windows, double-click `Open-EchoFist.cmd` to start directly in Android mode. Sign in to Unity Hub and activate a license before the first launch.
+
+- Unity 6000.3.31f1 with Android Build Support, OpenJDK 17, Android SDK 36 and NDK r27c
+- PICO OpenXR template with URP, Input System and XR Hands
+- Android ARM64, application ID `com.farukicen.echofist`
+
+The first import needs Git and internet access for Unity Package Manager. Open `Assets/Scenes/SampleScene.unity` for the template scene. Save local APKs in `Builds/`. The project contains the starting workspace only.
